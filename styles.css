@@ -1,0 +1,103 @@
+
+/*заголовок*/
+header {
+  background-color: #4a76a8;   
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-family: 'Dancing Script', cursive; 
+}
+/* */
+.content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+/*фотографияя */
+img {
+  max-width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  display: block;
+  margin: 20px auto;
+}
+/* заголовкии */
+h1, h2, h3 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+/* списки */
+ul {
+  list-style-type: circle;
+  margin-left: 20px;
+}
+
+ol {
+  margin-left: 20px;
+}
+/* ссылки*/
+a {
+  color: #4a76a8;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+/* кнопка */
+.btn {
+  display: inline-block;
+  background-color: #a0bad8;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin-top: 15px;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #35577d;
+}
+
+/* для отступа и центра заголовка */
+h1 {
+  text-align: center; 
+  margin-top: 20px;   
+  color: #333;       
+}
+
+h2, h3, p {
+  margin-left: 30px;  
+}
+
+.content {
+  max-width: 800px;   
+  margin: 0 auto;     
+  padding-left: 20px; 
+}
+
+a {
+  display: block;      
+  margin-left: 30px;  
+  margin-top: 5px;    
+  text-decoration: none; 
+  color: rgb(19, 57, 42);    
+}
+
+/* цвет при наведении на ссылки*/
+a:hover {
+  color: rgb(0, 0, 0);   
+}
+
+/* фон страницы */
+body {
+  background-color: #c6e9c6; 
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
